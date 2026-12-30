@@ -114,8 +114,6 @@ cask "copilot-cli"
 cask "font-jetbrains-mono-nerd-font"
 # Open-source video transcoder
 cask "handbrake-app"
-# Jellyfin desktop client
-cask "jellyfin-media-player"
 # Minimal installer for conda
 cask "miniconda"
 # Tool to control external monitor brightness & volume
@@ -126,6 +124,8 @@ cask "opencoworkai/tap/open-cowork", trusted: true
 cask "opencode-desktop"
 # Replacement for Docker Desktop
 cask "orbstack"
+# Clears caches and junk files by moving them to the Trash
+cask "purge"
 # Quick Look generator for Markdown files
 cask "qlmarkdown"
 # Team communication and collaboration software
@@ -137,19 +137,15 @@ cask "timemachineeditor"
 # Menu bar toolkit with keep-awake, system monitor and volume mixer
 cask "vorssaint"
 mas "AdGuard for Safari", id: 1440147259
-mas "Amphetamine", id: 937984704
 mas "Bitwarden", id: 1352778147
 mas "Bluetooth Inspector", id: 1509085044
 mas "DaisyDisk", id: 411643860
 mas "Day One", id: 1055511498
-mas "GarageBand", id: 682658836
 mas "Home Assistant", id: 1099568401
 mas "Horo", id: 1437226581
-mas "iMovie", id: 408981434
 mas "Infuse", id: 1136220934
 mas "Integrity", id: 513610341
 mas "Microsoft To Do", id: 1274495053
-mas "Owly", id: 882812218
 mas "Scrivener", id: 1310686187
 mas "SiteSucker", id: 442168834
 mas "Steam Link", id: 1246969117
